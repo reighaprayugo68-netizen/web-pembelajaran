@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master English Grade 12 - Pro Edition</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --dark-blue: #0f172a;
+            --blue: #2563eb;
+            --orange: #f59e0b;
+            --green: #10b981;
+            --red: #ef4444;
+            --gray: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #eef2f6;
+            margin: 0;
+            color: #334155;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header --- */
+        header {
+            background: var(--dark-blue);
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: -1px; }
+        .logo span { color: var(--orange); }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--orange); }
+
+        /* --- Layout --- */
+        .wrapper {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 25px;
+            padding: 0 20px;
+        }
+
+        @media (max-width: 900px) { .wrapper { grid-template-columns: 1fr; } }
+
+        /* --- Materials Card --- */
+        .material-card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+        }
+
+        .category-tag {
+            background: #dbeafe;
+            color: var(--blue);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        h2.title { font-size: 1.8rem; color: var(--dark-blue); margin: 15px 0; }
+        
+        .box-info {
+            background: var(--gray);
+            border-left: 4px solid var(--blue);
+            padding: 15px;
+            margin: 15px 0;
+            font-style: italic;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        table th, table td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        /* --- Quiz Sidebar --- */
+        .sidebar { position: sticky; top: 90px; height: fit-content; }
+
+        .quiz-box {
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--blue);
+        }
+
+        .timer {
+            float: right;
+            color: var(--red);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .option {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 2px solid #f1f5f9;
+            border-radius: 10px;
+            text-align: left;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .option:hover { border-color: var(--blue); background: #eff6ff; }
+        .option.active { border-color: var(--blue); background: var(--blue); color: white; }
+
+        .btn-next {
+            width: 100%;
+            padding: 15px;
+            background: var(--dark-blue);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        /* --- Glossary Section --- */
+        .glossary {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .vocab-item {
+            background: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            font-size: 0.85rem;
+        }
+
+        .vocab-item b { color: var(--blue); }
+
+        footer { text-align: center; padding: 40px; background: var(--dark-blue); color: white; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">ENGLISH<span>XII</span> PRO</div>
+    <nav>
+        <a href="#materi"><i class="fas fa-book"></i> Materi</a>
+        <a href="#vocab"><i class="fas fa-list"></i> Vocab</a>
+        <a href="#quiz"><i class="fas fa-pen"></i> Latihan</a>
+    </nav>
+</header>
+
+<div class="wrapper">
+    <main id="materi">
+        <div class="material-card">
+            <span class="category-tag">Grammar: Interpersonal</span>
+            <h2 class="title">1. Offering Help/Services</h2>
+            <p>Di kelas 12, fokusnya adalah penggunaan modal auxiliaries untuk menawarkan bantuan secara formal kepada klien atau atasan.</p>
+            
+            <table>
+                <tr style="background: #f1f5f9;">
+                    <th>Fungsi</th>
+                    <th>Contoh Ekspresi</th>
+                </tr>
+                <tr>
+                    <td><b>Formal</b></td>
+                    <td>"May I assist you with...?", "Would you like me to...?"</td>
+                </tr>
+                <tr>
+                    <td><b>Informal</b></td>
+                    <td>"Need a hand?", "Can I help you with...?"</td>
+                </tr>
+                <tr>
+                    <td><b>Accepting</b></td>
+                    <td>"That would be very helpful, thank you."</td>
+                </tr>
+                <tr>
+                    <td><b>Declining</b></td>
+                    <td>"I appreciate it, but I can manage myself."</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="material-card">
+            <span class="category-tag">Grammar: Conditional</span>
+            <h2 class="title">2. If-Clause Complex Pattern</h2>
+            <p>Bukan sekadar pengandaian, tapi If-Clause yang berfungsi sebagai saran, perintah, atau menunjukkan fakta umum.</p>
+            
+            <div class="box-info">
+                <b>Pola Suggestion (Saran):</b><br>
+                If + Simple Present, S + Should/Had Better + V1<br>
+                <i>Ex: If you want to master English, you should practice every day.</i>
+            </div>
+            
+            <div class="box-info">
+                <b>Pola Imperative (Perintah):</b><br>
+                If + Simple Present, V1 (Perintah)!<br>
+                <i>Ex: If you find any difficulties, ask your teacher!</i>
+            </div>
+        </div>
+
+        <div class="material-card" id="vocab">
+            <span class="category-tag">Reading: Analytical</span>
+            <h2 class="title">3. Discussion Text Analysis</h2>
+            <p>Teks diskusi adalah teks yang menyajikan dua sudut pandang (pros & cons) tentang sebuah isu. Sangat sering muncul di UN/UTBK.</p>
+            
+            <b>Struktur Detail:</b>
+            <ol>
+                <li><b>Statement of Issue:</b> Memperkenalkan topik dan masalah.</li>
+                <li><b>Arguments For:</b> Alasan pendukung beserta bukti (pro).</li>
+                <li><b>Arguments Against:</b> Alasan penentang beserta bukti (kontra).</li>
+                <li><b>Conclusion/Recommendation:</b> Kesimpulan netral atau saran penulis.</li>
+            </ol>
+
+            <h4>Glossary Penting (Vocabulary):</h4>
+            <div class="glossary">
+                <div class="vocab-item"><b>Pros:</b> Setuju</div>
+                <div class="vocab-item"><b>Cons:</b> Tidak setuju</div>
+                <div class="vocab-item"><b>Issue:</b> Masalah</div>
+                <div class="vocab-item"><b>Viewpoint:</b> Sudut pandang</div>
+                <div class="vocab-item"><b>Advantage:</b> Keuntungan</div>
+                <div class="vocab-item"><b>Disadvantage:</b> Kerugian</div>
+                <div class="vocab-item"><b>Therefore:</b> Oleh karena itu</div>
+                <div class="vocab-item"><b>However:</b> Namun</div>
+            </div>
+        </div>
+    </main>
+
+    <aside class="sidebar" id="quiz">
+        <div class="quiz-box">
+            <div class="timer" id="timer">30</div>
+            <h3 style="margin:0 0 20px 0;">Quiz Challenge</h3>
+            
+            <div id="quiz-area">
+                <p id="q-text" style="font-weight:600; font-size:1.1rem;">Loading soal...</p>
+                <div id="options-area"></div>
+                <button class="btn-next" onclick="submitAns()">Submit Answer</button>
+            </div>
+
+            <div id="result-area" style="display:none; text-align:center;">
+                <h2 id="score-text">0</h2>
+                <p>Skor Anda</p>
+                <button class="btn-next" onclick="location.reload()">Ulangi</button>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<footer>
+    <p>&copy; 2026 Master English SMA Kelas 12. Didesain untuk Kesuksesan Belajar.</p>
+</footer>
+
+<script>
+    const quizData = [
+        {
+            q: "Receptionist: 'Good morning, sir. _____?' <br>Guest: 'Yes, I'd like to book a room.'",
+            o: ["Can you help me", "What are you doing here", "May I help you", "Do you want to go"],
+            c: 2,
+            exp: "May I help you adalah cara formal menawarkan jasa (Offering help)."
+        },
+        {
+            q: "If you don't want to get sick, ________.",
+            o: ["You would sleep", "Take a rest", "You should took a rest", "You sleep"],
+            c: 1,
+            exp: "Ini pola Imperative (If Present, V1). 'Take a rest' adalah perintah langsung."
+        },
+        {
+            q: "In a Discussion text, words like 'However' and 'On the other hand' are used to...",
+            o: ["Add more info", "Show contrast", "End the story", "Give example"],
+            c: 1,
+            exp: "Words of contrast digunakan untuk menunjukkan perbedaan antara argumen Pro dan Kontra."
+        },
+        {
+            q: "If you want to be a doctor, you ______ study hard.",
+            o: ["Would", "Could", "Should", "Had"],
+            c: 2,
+            exp: "Suggestion (saran) menggunakan pola S + Should + V1."
+        },
+        {
+            q: "What is the purpose of 'Recommendation' in a Discussion Text?",
+            o: ["To tell a funny story", "To describe a person", "To summarize and give a stance", "To explain how to make something"],
+            c: 2,
+            exp: "Recommendation berisi ringkasan dan posisi penulis terhadap isu tersebut."
+        }
+    ];
+
+    let currentQ = 0;
+    let score = 0;
+    let timeLeft = 30;
+    let timerInterval;
+    let selected = null;
+
+    function startTimer() {
+        clearInterval(timerInterval);
+        timeLeft = 30;
+        document.getElementById('timer').innerText = timeLeft;
+        timerInterval = setInterval(() => {
+            timeLeft--;
+            document.getElementById('timer').innerText = timeLeft;
+            if(timeLeft <= 0) submitAns();
+        }, 1000);
+    }
+
+    function loadQuestion() {
+        startTimer();
+        const data = quizData[currentQ];
+        document.getElementById('q-text').innerHTML = `${currentQ+1}. ${data.q}`;
+        const optArea = document.getElementById('options-area');
+        optArea.innerHTML = "";
+        
+        data.o.forEach((opt, i) => {
+            const btn = document.createElement('button');
+            btn.className = 'option';
+            btn.innerHTML = opt;
+            btn.onclick = () => {
+                document.querySelectorAll('.option').forEach(el => el.classList.remove('active'));
+                btn.classList.add('active');
+                selected = i;
+            };
+            optArea.appendChild(btn);
+        });
+    }
+
+    function submitAns() {
+        if(selected === quizData[currentQ].c) {
+            score += 20;
+        }
+        
+        selected = null;
+        currentQ++;
+        
+        if(currentQ < quizData.length) {
+            loadQuestion();
+        } else {
+            clearInterval(timerInterval);
+            document.getElementById('quiz-area').style.display = 'none';
+            document.getElementById('timer').style.display = 'none';
+            document.getElementById('result-area').style.display = 'block';
+            document.getElementById('score-text').innerText = score;
+        }
+    }
+
+    loadQuestion();
+</script>
+
+</body>
+</html>
